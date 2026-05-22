@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+*.log
+
+# Cursor / local assets (not part of the app)
+assets/
+
+# Optional local config overrides (keep connection.php in repo for this student project)
+.env
+.env.local
