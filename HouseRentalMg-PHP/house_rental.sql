@@ -195,7 +195,7 @@ CREATE TABLE `owner` (
 --
 
 INSERT INTO `owner` (`o_id`, `name`, `email`, `pwd`, `mobile_no`, `occupation`, `no_of_houses`, `country`, `state`, `city`, `address`) VALUES
-(1, 'Megha', 'megha@gmail.com', 'ppppp', 8660826138, 'software developer', 3, 'india', 'karnataka', 'bangalore', 'vrpura'),
+(1, 'Harry Denn', 'harry@gmail.com', 'password', 124579669, 'Web Developer', 3, 'USA', 'Bilzen', 'bangalore', 'South Kylerstad'),
 (2, 'Khushi', 'khushi@gmail.com', 'kkkkk', 4444555556, 'Doctor', 2, 'India', 'Karnataka', 'Bangalore', 'Bel Circle'),
 (3, 'Nisha', 'nisha@gmail.com', 'nnnnn', 6764387428, 'Teacher', 0, 'india', 'kerela', 'tiruvanthapuram', 'tiruvanthapuram'),
 (4, 'Yash ', 'yash@gmail.com', 'yyyyy', 8797879798, 'IAS', 0, 'india', 'jharkhand', 'ranchi', 'ranchi'),

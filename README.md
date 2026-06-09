@@ -41,10 +41,7 @@ Then open: `http://localhost:8000/index.html` (MySQL must still be running).
 | Owner  | harry@gmail.com        | password |
 | Tenant | spellfrancis@gmail.com | password |
 
+demo.owner@example.com / demo123
 ## VS Code
 
 Use **Terminal → Run Task → Start PHP server (House Rental)** or follow the XAMPP URL above.
-
-## Author
-
-Megha Singh (original project)
